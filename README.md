@@ -193,22 +193,8 @@ README.md               # This file
 .gitignore              # .terraform/, *.tfstate, *.tfvars
 ```
 
-## Push + Destroy
-
-```powershell
-git init
-git add .
-git commit -m "secure-compliance-bank: Prowler 40 to 0 - hardened in place"
-git branch -M main
-git remote add origin https://github.com/Atapoayiishmael/secure-compliance-bank.git
-git push -u origin main
-
-terraform destroy -auto-approve
-```
-
-Check in console after destroy: VPC, RDS, EKS, NAT, IGW all gone. If IGW sticks, detach first, then delete VPC.
 
 ## Author
 
-Atapo Ishmael Kwame — Solutions Architect | AWS, Terraform, EKS
+Atapoayi Ishmael Kwame — Solutions Architect | AWS, Terraform, EKS
 LinkedIn: https://www.linkedin.com/in/atapoayiishmael/
